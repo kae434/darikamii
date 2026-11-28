@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>One Day Only</title>
+  <meta name="description" content="Satu hari, satu acara kecil: selamat ulang tahun.">
+  <meta name="theme-color" content="#F5EFE3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="is-locked">
+
+  <section class="intro" id="intro" aria-labelledby="intro-title">
+    <div class="intro__bar">
+      <span class="chip">Event Spesial😜👈</span>
+      <span class="chip chip--ghost">Edisi 1 Hari</span>
+    </div>
+
+    <div class="intro__grid">
+      <h1 class="intro__title" id="intro-title">
+        <span>BUAT</span>
+        <span>SUNDA</span>
+      </h1>
+
+      <div class="intro__ticket">
+        <svg class="badge" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <defs><path id="badge-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+          <circle cx="60" cy="60" r="58" fill="var(--butter)" stroke="var(--ink)" stroke-width="2"/>
+          <g class="badge__spin">
+            <text font-size="11" font-weight="700" fill="var(--ink)">
+              <textPath href="#badge-circle" textLength="272" lengthAdjust="spacing">CIEE ADA APA YAH • CIEE • </textPath>
+            </text>
+          </g>
+          <text x="60" y="71" text-anchor="middle" font-size="30" font-weight="800" fill="var(--ink)">18</text>
+        </svg>
+
+        <p class="eyebrow">dari kita temen discord</p>
+        <p class="intro__for">buat etmint</p>
+        <p class="intro__name" data-name></p>
+        <p class="intro__sub"></p>
+        <button type="button" class="btn btn--primary" id="open-btn">
+          APAANIN<span aria-hidden="true">→</span>
+        </button>
+        <p class="hint">Hari ini hari apa yahh</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="app" id="app" inert>
+    <a class="skip" href="#main">Lewati ke konten</a>
+
+    <header class="nav">
+      <a class="nav__brand" href="#poster">One Day Only</a>
+      <nav class="nav__links" aria-label="Navigasi acara">
+        <a href="#poster">Poster</a>
+        <a href="#announce">Kabar</a>
+        <a href="#inside">Acara</a>
+        <a href="#closing">Penutup</a>
+      </nav>
+      <button type="button" class="music" id="music-btn" aria-pressed="false" aria-label="Putar musik">
+        <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="music__label" id="music-label">Musik</span>
+      </button>
+    </header>
+
+    <main id="main">
+
+    
+      <section class="poster" id="poster" aria-labelledby="poster-title">
+        <div class="poster__frame reveal">
+          <div class="poster__meta">
+            <span>No. 001</span>
+            <span class="live"><i aria-hidden="true"></i> Live · hari ini saja</span>
+          </div>
+
+          <p class="poster__kicker">Selamat ulang tahun</p>
+          <h2 class="poster__name" id="poster-title" tabindex="-1" data-name></h2>
+          <p class="poster__line">Satu hari, satu acara, dan kamu bintang tamunya.</p>
+          <p class="poster__sub">anjayyy</p>
+
+          <div class="poster__stage">
+            <button type="button" class="sticker" id="sticker" aria-label="Stiker 18 Tahun">
+              <span>18</span><span>Tahun</span>
+            </button>
+            <div class="balloons">
+              <button type="button" class="balloon balloon--a" aria-label="Pecahkan balon"><i aria-hidden="true"></i></button>
+              <button type="button" class="balloon balloon--b" aria-label="Pecahkan balon"><i aria-hidden="true"></i></button>
+              <button type="button" class="balloon balloon--c" aria-label="Pecahkan balon"><i aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ticker" aria-hidden="true">
+          <div class="ticker__track">
+            <span>Happy Birthday ✦ ciee ✦ udah 18 ✦ Selamat Ulang Tahun ✦ Selamat menjadi dewasa ✦ </span>
+            <span>Happy Birthday ✦ ciee ✦ udah 18 ✦  Selamat menjadi dewasa ✦ </span>
+          </div>
+        </div>
+      </section>
+
+      <section class="announce" id="announce" aria-labelledby="announce-title">
+        <div class="wrap announce__grid">
+          <div class="reveal">
+            <p class="eyebrow">well well well</p>
+            <h2 class="display" id="announce-title"> CIEE UDAH LEGAL <br><em>Congrats Congrat</em></h2>
+            <p class="lead">Akhirnya bisa ngobrol di Roblox sama orang 18 tahun ke atas ya walaupun pakai ktp nya echi bukan KTP sendiri wkwkwk tapi nggak masalah itu yang penting ya udah 18 tahun mau bilang apa lagi ya di sini bingung.</p>
+
+            <button type="button" class="btn btn--ghost" id="psst-btn" aria-expanded="false" aria-controls="psst-note">
+              Ada catatan kecil, mau baca?
+            </button>
+            <p class="psst" id="psst-note" hidden>selamat ulang tahun! dari kita teman teman discrod</p>
+          </div>
+
+          <aside class="ticket reveal" style="--d:.1s" aria-label="Detail acara">
+            <div class="ticket__top"><span>Admit One</span><span>No. 001</span></div>
+            <dl>
+              <div><dt>Acara</dt><dd>Ulang Tahun, edisi tahun ini</dd></div>
+              <div><dt>Bintang tamu</dt><dd data-name></dd></div>
+              <div><dt>Waktu</dt><dd>Hari ini, pull day</dd></div>
+              <div><dt>Dress code</dt><dd>Bebas, yang penting nyaman</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      
+      <section class="inside" id="inside" aria-labelledby="inside-title">
+        <div class="wrap">
+          <div class="reveal">
+            <p class="eyebrow"></p>
+            <h2 class="display" id="inside-title">What’s <em>inside.</em></h2>
+            <p class="lead">Empat hal kecil buat cari. pencet, buka, acak, atau cari tahu sendiri jangan manja udah 18 tahun.</p>
+          </div>
+
+          <div class="cards">
+            
+            <article class="card card--notes reveal" aria-labelledby="notes-title">
+              <header class="card__head"><span class="tag">01</span><h3 id="notes-title">Surat dari kami</h3></header>
+              <button type="button" class="envelope" id="note-open" aria-expanded="false" aria-controls="note-body">
+                <span class="envelope__icon" aria-hidden="true">✉</span>
+                <span>Ketuk untuk membuka surat</span>
+              </button>
+             <div class="note" id="note-body" hidden tabindex="-1">
+  <p class="note__count" id="note-count"></p>
+  <ul class="notes" id="note-list"></ul>
+</div>
+            </article>
+
+           
+            <article class="card card--moments reveal" style="--d:.08s" aria-labelledby="moments-title">
+              <header class="card__head"><span class="tag">02</span><h3 id="moments-title">MC</h3></header>
+              <div class="polaroids" id="polaroids"></div>
+            
+            </article>
+
+            <article class="card card--random reveal" aria-labelledby="random-title">
+              <header class="card__head"><span class="tag">03</span><h3 id="random-title">Pesan<br>Anak-anak  Discord</h3></header>
+              <p class="random__text" id="random-text" aria-live="polite">Tekan tombol di bawah, lihat apa yang keluar.</p>
+              <div class="random__foot">
+                <button type="button" class="btn btn--primary" id="random-btn">Acak</button>
+                <span class="random__count" id="random-count"></span>
+              </div>
+            </article>
+
+            
+            <article class="card card--surprise reveal" style="--d:.08s" aria-labelledby="surprise-title">
+              <header class="card__head"><span class="tag">04</span><h3 id="surprise-title">Surprise</h3></header>
+              <button type="button" class="gift" id="gift-btn" aria-describedby="gift-hint">
+                <span class="gift__box" aria-hidden="true">🎁</span>
+                <span class="gift__label" id="gift-label">Ketuk 3 kali</span>
+              </button>
+              <div class="dots" id="gift-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <p class="card__hint" id="gift-hint">.</p>
+              <p class="surprise__msg" id="gift-msg" hidden>copas link nya<br>https://www.tiktok.com/@the.mark191/video/7703428658618191124?is_from_webapp=1&sender_device=pc&web_id=7688198619073758740</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing dark" id="closing" aria-labelledby="closing-title">
+        <div class="wrap closing__inner">
+          <p class="eyebrow eyebrow--light reveal">Penutup acara</p>
+          <h2 class="closing__title reveal" id="closing-title">That’s it <em>for today.</em></h2>
+          <p class="lead lead--light reveal">Selamat menikmati hari spesialmu. Semoga banyak hal baik menyusul di tahun ini!</p>
+
+          <div class="stubwrap reveal">
+            <div class="stub" id="stub">
+              <div class="stub__main">
+                <span class="stub__label">One Day Only</span>
+                <span class="stub__big" data-name></span>
+                <span class="stub__small">Terima kasih sudah hadir</span>
+              </div>
+              <button type="button" class="stub__tear" id="tear-btn" aria-pressed="false" aria-label="Sobek bagian tiket">
+                <span aria-hidden="true">✂</span>
+                <span>Sobek</span>
+              </button>
+            </div>
+            <p class="stub__note" id="stub-note" hidden>Tiket disimpan. Sampai jumpa di edisi tahun depan<br>Insyallah kalo tidak sibuk</p>
+          </div>
+
+          <button type="button" class="btn btn--light" id="replay-btn">Kembali ke atas ↑</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">HBD</footer>
+  </div>
+
+  <div class="yt-holder" aria-hidden="true"><div id="yt-player"></div></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
