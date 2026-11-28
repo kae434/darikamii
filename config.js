@@ -65,6 +65,6 @@ window.ODO_CONFIG = {
       "orng sunda manis kata gerr",
       "ilmu esmpe",
       "saya akan lawan",
-      "
+      
   ]
 };
