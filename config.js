@@ -65,6 +65,17 @@ window.ODO_CONFIG = {
       "orng sunda manis kata gerr",
       "ilmu esmpe",
       "saya akan lawan",
+      "TAI UCING DI SANGRAI PARARUSING BRAY",
+      "2RIBU????",
+      "AMSSBLHSGHARKMAKG",
+      "Rumah kardus",
+      "wowo cinta anin",
+      "nahnul sayang eri",
+      "bang al cinta eri",
+      "when yh xdiz ot 6",
+      "in this life semoga kita bisa nonton konser xdiz trus dengerin genjrengan momm nahnul secara langsung",
+      "when yah bisa ngumpul bareng lagi ber 4",
+
       
   ]
 };
