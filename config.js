@@ -56,7 +56,7 @@ window.ODO_CONFIG = {
       "ijin tampill",
       "semoga 033 ikut merayakan",
       "0:33 😭😭🤟😭😭 😱😚 😭😭😭😭😱 🤟🤟🤟🤟",
-      "jadi gak udah rapih in",
+      "jadi gak udah rapih in🐔",
       "ilham ilmu hitam",
       "tidak terpancing",
       "ceunah mereun",
