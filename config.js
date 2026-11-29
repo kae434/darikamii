@@ -32,6 +32,18 @@ window.ODO_CONFIG = {
       from: "caca",
       text:`happi besdey anin semoga panjang umur sehat selalu, makin Sholehah, makin sayang keluarga km, makin sabar lagi, dan semoga rezekinya melimpah seperti air zam zam`
     },
+    {
+      form: "Keyes",
+      text: `hbd atminn,ciee udah dewasa semoga panjang umur,banyak duitnya semoga whislist tahun ini ini tercapai dan makin bahagia juga hidup nya gk banyak masalah and may life treat you kindly`
+    },
+    {
+      form: "gerr",
+      text: `Anjayyyyyyyyy frieren udh legal euy , SELAMAT ULANG TAHUN YANG KE 18 , WYATB, SEMOGA PANJANG UMUR , SEHAT SELALU , REJEKI NYA SELALU DILANCARKAN , BAHAGIA SELALU, SELALU DIKELILINGI DENGAN ORANG YANG BAIK , JADI ANAK SHOLEHAH 
+DAN MAKASIH BANYAK JUGA BIKININ SERVER NONGKI INI MEMPERTEMUKAN ORANG ORANG YANG ASIK , SERU
+TEMPAT BUAT SHARING SHARING BARENG , MAIN BARENG DAN LAIN SEBAGAI 
+ITUUU SAJA DARI AKU , HBD YAAA ANINNN
+
+},
   ],
 
   pesanrandom: [
